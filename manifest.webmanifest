@@ -1,1 +1,16 @@
 
+
+{
+  "id": "/",
+  "name": "خٹک بیلٹ ٹیلی فون ڈائریکٹری",
+  "short_name": "خٹک ڈائریکٹری",
+  "description": "خٹک بیلٹ، ضلع میانوالی کے عوام کے لیے ٹیلی فون رابطوں کی عوامی ڈائریکٹری۔",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6f4",
+  "theme_color": "#123b35",
+  "lang": "ur",
+  "dir": "rtl"
+}
