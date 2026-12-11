@@ -116,6 +116,42 @@ function showPending(snapshot){
  });
 }
 if(!configured){
+  function showApprovedAdmin(snapshot){
+ const box=$("approvedAdmin");
+ box.innerHTML="<h2>منظور شدہ رابطے</h2>";
+
+ if(snapshot.empty){
+  box.innerHTML+="<div class='empty'>کوئی منظور شدہ رابطہ موجود نہیں۔</div>";
+  return;
+ }
+
+ snapshot.forEach(s=>{
+  const c=s.data();
+  const el=document.createElement("div");
+  el.className="card";
+
+  const info=document.createElement("div");
+  info.textContent=`${c.name} — ${c.phone} — ${c.village}`;
+  el.append(info);
+
+  const del=document.createElement("button");
+  del.className="danger";
+  del.textContent="ڈیلیٹ کریں";
+
+  del.onclick=async()=>{
+   if(!confirm("کیا آپ واقعی یہ رابطہ حذف کرنا چاہتے ہیں؟")) return;
+   try{
+    await deleteDoc(doc(db,"contacts",s.id));
+    alert("رابطہ حذف ہوگیا۔");
+   }catch(err){
+    alert("حذف نہیں ہوسکا۔ ایڈمن اجازت چیک کریں۔");
+   }
+  };
+
+  el.append(del);
+  box.append(el);
+ });
+}
  message($("submitMsg"),"ایپ کو فعال کرنے کے لیے پہلے README میں دی گئی Firebase سیٹنگ مکمل کریں۔");
  $("contacts").innerHTML='<div class="empty">Firebase کنکشن سیٹ اپ ہونے کے بعد منظور شدہ نمبرز یہاں دکھائی دیں گے۔</div>';
  message($("adminMsg"),"ایڈمن پینل فعال کرنے کے لیے Firebase سیٹنگ درکار ہے۔");
