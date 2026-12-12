@@ -92,20 +92,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
 <footer>خٹک بیلٹ ٹیلی فون ڈائریکٹری — عوامی سہولت کے لیے</footer>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import {
-  getFirestore,
-  collection,
-  addDoc,
-  query,
-  where,
-  onSnapshot,
-  doc,
-  updateDoc,
-  deleteDoc,
-  serverTimestamp,
-  getDocs,
-  runTransaction
-} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getFirestore, collection, addDoc, query, where, onSnapshot, doc, updateDoc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
 const firebaseConfig = {
@@ -120,46 +107,7 @@ const ADMIN_UID = "SMmGCci6ZhTPJFmf6n5Bh6VtJAl1";
 const $ = id => document.getElementById(id);
 let db, auth, allContacts=[];
 let stopPending=null, stopApprovedAdmin=null;
-function message(el,text){function normalizePhone(phone) {
-  let digits = String(phone || "").replace(/\D/g, "");
-
-  if (digits.startsWith("92")) {
-    digits = "0" + digits.slice(2);
-  }
-
-  return digits;
-}
-
-function phoneKey(phone) {let phoneCheckTimer = null;
-
-$("contactForm").elements.phone.addEventListener("input", () => {
-  clearTimeout(phoneCheckTimer);
-
-  const phone = normalizePhone(
-    $("contactForm").elements.phone.value
-  );
-
-  const msg = $("submitMsg");
-
-  msg.innerHTML = "";
-
-  if (phone.length < 11) return;
-
-  phoneCheckTimer = setTimeout(async () => {
-    try {
-      const lockRef = doc(db, "phoneLocks", phone);
-      const lockSnap = await getDoc(lockRef);
-
-      if (lockSnap.exists()) {
-        message(msg, "یہ نمبر پہلے سے ڈائریکٹری میں محفوظ ہے۔ دوسرا نمبر درج کریں۔");
-      }
-    } catch (error) {
-      message(msg, "نمبر کی جانچ نہیں ہوسکی۔ انٹرنیٹ چیک کریں۔");
-    }
-  }, 400);
-});
-  return normalizePhone(phone);
-}
+function message(el,text){el.innerHTML='<div class="msg"></div>';el.firstChild.textContent=text;}
 
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));
