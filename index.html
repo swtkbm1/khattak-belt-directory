@@ -1,292 +1,89 @@
 <!doctype html>
 <html lang="ur" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#123b35">
-<title>خٹک بیلٹ ٹیلی فون ڈائریکٹری</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b35"><title>خٹک بیلٹ ٹیلی فون ڈائریکٹری</title>
 <link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{--green:#123b35;--green2:#1d6255;--gold:#d6ad59;--bg:#f3f6f4;--ink:#172522;--muted:#66736e;--line:#dce5df}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Naskh Arabic",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Naskh Arabic",sans-serif}
 header{background:linear-gradient(135deg,var(--green),var(--green2));color:white;padding:24px 18px 28px;border-radius:0 0 24px 24px}
-.wrap{max-width:850px;margin:auto;padding:0 14px}
-h1{font-size:24px;margin:0 0 7px}
-header p{margin:0;color:#e0eee8;font-size:14px}
-.founder{margin-top:12px!important;color:#fff!important;font-weight:700}
-.english{font-size:12px!important;margin-top:3px!important}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-.tab,button{border:0;border-radius:12px;padding:11px 15px;font:inherit;cursor:pointer}
-.tab{background:#e3ebe6;color:var(--green)}
-.tab.active,button.primary{background:var(--green);color:white}
+.wrap{max-width:850px;margin:auto;padding:0 14px}h1{font-size:24px;margin:0 0 7px}header p{margin:0;color:#e0eee8;font-size:14px}
+.founder{margin-top:12px!important;color:#fff!important;font-weight:700}.english{font-size:12px!important;margin-top:3px!important}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tab,button{border:0;border-radius:12px;padding:11px 15px;font:inherit;cursor:pointer}
+.tab{background:#e3ebe6;color:var(--green)}.tab.active,button.primary{background:var(--green);color:white}
 .card{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 4px 16px #173b3010}
 input,select{width:100%;padding:12px;border:1px solid #cbd8d0;border-radius:11px;font:inherit;background:white;margin:6px 0 12px}
-label{font-size:14px;font-weight:650}
-button{background:#e8efea;color:var(--green);margin:4px 2px}
-button.danger{background:#fae8e6;color:#9d2e25}
-button.ok{background:#e0f2e7;color:#17633a}
-button:disabled{opacity:.55;cursor:not-allowed}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
-.name{font-weight:750;font-size:18px}
-.meta{color:var(--muted);font-size:13px;margin-top:4px}
-.phone{direction:ltr;text-align:right;font-weight:700;letter-spacing:.3px}
-.pill{font-size:12px;background:#fff4d9;color:#775514;padding:4px 9px;border-radius:30px}
-.hidden{display:none!important}
-.empty{text-align:center;color:var(--muted);padding:28px 8px}
-small.note{color:var(--muted);line-height:1.7;display:block}
-.msg{padding:10px;border-radius:10px;background:#edf5ef;margin:8px 0;font-size:14px}
+label{font-size:14px;font-weight:650}button{background:#e8efea;color:var(--green);margin:4px 2px}button.danger{background:#fae8e6;color:#9d2e25}button.ok{background:#e0f2e7;color:#17633a}
+button:disabled{opacity:.55;cursor:not-allowed}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.name{font-weight:750;font-size:18px}.meta{color:var(--muted);font-size:13px;margin-top:4px}.phone{direction:ltr;text-align:right;font-weight:700;letter-spacing:.3px}
+.pill{font-size:12px;background:#fff4d9;color:#775514;padding:4px 9px;border-radius:30px}.hidden{display:none!important}
+.empty{text-align:center;color:var(--muted);padding:28px 8px}small.note{color:var(--muted);line-height:1.7;display:block}
+.msg{padding:10px;border-radius:10px;background:#edf5ef;margin:8px 0;font-size:14px}.msg.error{background:#fff0ee;color:#922c24}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
-</style>
-</head>
+</style></head>
 <body>
-<header><div class="wrap">
-<h1>خٹک بیلٹ ٹیلی فون ڈائریکٹری</h1>
+<header><div class="wrap"><h1>خٹک بیلٹ ٹیلی فون ڈائریکٹری</h1>
 <p>خٹک بیلٹ، ضلع میانوالی — رابطوں کا بااعتماد مرکز</p>
-<p class="founder">بانی و منتظم: قمر زمان خٹک</p>
-<p class="english">Founder &amp; Administrator</p>
-</div></header>
+<p class="founder">بانی و منتظم: قمر زمان خٹک</p><p class="english">Founder &amp; Administrator</p></div></header>
 <main class="wrap">
 <div class="tabs">
 <button class="tab active" data-tab="directory">ٹیلی فون ڈائریکٹری</button>
 <button class="tab" data-tab="submit">نمبر شامل کریں</button>
 <button class="tab" data-tab="admin">ایڈمن پینل</button>
 </div>
-<section id="directory">
-<div class="card"><label for="search">نام، گاؤں، پیشہ یا موبائل نمبر تلاش کریں</label><input id="search" placeholder="مثلاً محمد، ٹولہ منگلی، ڈاکٹر..."></div>
-<div id="contacts"><div class="empty">ڈائریکٹری لوڈ ہو رہی ہے...</div></div>
-</section>
-<section id="submit" class="hidden">
-<div class="card">
-<h2>نیا رابطہ جمع کروائیں</h2>
+<section id="directory"><div class="card"><label for="search">نام، گاؤں، پیشہ یا موبائل نمبر تلاش کریں</label><input id="search" placeholder="مثلاً محمد، ٹولہ منگلی، ڈاکٹر..."></div><div id="contacts"><div class="empty">ڈائریکٹری لوڈ ہو رہی ہے...</div></div></section>
+<section id="submit" class="hidden"><div class="card"><h2>نیا رابطہ جمع کروائیں</h2>
 <form id="contactForm">
 <label>شخص کا نام *</label><input name="name" required maxlength="70" placeholder="پورا نام">
-<label>موبائل نمبر *</label><input name="phone" required maxlength="20" placeholder="03XXXXXXXXX" inputmode="tel">
+<label>موبائل نمبر *</label><input name="phone" id="phoneInput" required maxlength="20" placeholder="03XXXXXXXXX" inputmode="tel">
 <div id="phoneMsg"></div>
 <label>گاؤں / علاقہ *</label><input name="village" required maxlength="70" placeholder="مثلاً ٹولہ منگلی">
 <label>پیشہ / کاروبار</label><input name="profession" maxlength="70" placeholder="مثلاً دکاندار، استاد، ڈاکٹر">
 <label>اضافی تفصیل (اختیاری)</label><input name="details" maxlength="120" placeholder="مختصر تعارف">
 <label style="font-weight:500"><input type="checkbox" required style="width:auto;margin-left:6px"> میں تصدیق کرتا/کرتی ہوں کہ اس شخص نے اپنا نمبر ڈائریکٹری میں شائع کرنے کی اجازت دی ہے۔</label>
-<button class="primary" id="submitBtn" type="submit">منظوری کے لیے جمع کروائیں</button>
-</form>
-<small class="note">آپ کی درخواست پہلے ایڈمن کے پاس جائے گی۔ منظوری سے پہلے نمبر عوامی ڈائریکٹری میں نظر نہیں آئے گا۔</small>
-<div id="submitMsg"></div>
-</div>
-</section>
-<section id="admin" class="hidden">
-<div class="card">
-<h2>ایڈمن لاگ اِن</h2>
-<p class="meta">صرف مجاز ایڈمن درخواستیں منظور یا مسترد کر سکتا ہے۔</p>
-<form id="loginForm">
-<label>ای میل</label><input name="email" type="email" required>
-<label>پاس ورڈ</label><input name="password" type="password" required>
-<button class="primary" type="submit">لاگ اِن</button>
-</form>
-<div id="adminMsg"></div>
-<button id="logout" class="hidden" type="button">لاگ آؤٹ</button>
-</div>
-<div id="migration" class="card hidden">
-<h3>پرانے نمبرز کی ایک مرتبہ جانچ</h3>
-<p class="meta">یہ بٹن موجودہ منظور شدہ اور زیرِ منظوری نمبرز کے لیے ڈپلیکیٹ روکنے کے ریکارڈ بنائے گا۔</p>
-<button class="primary" id="migrateBtn" type="button">پرانے نمبرز کی جانچ اور محفوظ کریں</button>
-<div id="migrationMsg"></div>
-</div>
-<div id="pending"></div>
-<div id="approvedAdmin"></div>
-</section>
-</main>
-<footer>خٹک بیلٹ ٹیلی فون ڈائریکٹری — عوامی سہولت کے لیے</footer>
+<button class="primary" id="submitBtn" type="submit">منظوری کے لیے جمع کروائیں</button></form>
+<small class="note">آپ کی درخواست پہلے ایڈمن کے پاس جائے گی۔ منظوری سے پہلے نمبر عوامی ڈائریکٹری میں نظر نہیں آئے گا۔ ایک موبائل نمبر صرف ایک مرتبہ درج ہوسکتا ہے۔</small><div id="submitMsg"></div></div></section>
+<section id="admin" class="hidden"><div class="card"><h2>ایڈمن لاگ اِن</h2><p class="meta">صرف مجاز ایڈمن درخواستیں منظور یا مسترد کر سکتا ہے۔</p>
+<form id="loginForm"><label>ای میل</label><input name="email" type="email" required><label>پاس ورڈ</label><input name="password" type="password" required><button class="primary" type="submit">لاگ اِن</button></form>
+<div id="adminMsg"></div><button id="logout" class="hidden" type="button">لاگ آؤٹ</button></div>
+<div id="migrationBox" class="card hidden"><h3>پرانے نمبروں کی ایک مرتبہ جانچ</h3><p class="meta">یہ بٹن موجودہ منظور شدہ اور زیرِ منظوری رابطوں کے نمبروں کو ڈپلیکیٹ سے محفوظ کرے گا۔ اسے نئی درخواستیں آزمانے سے پہلے ایک مرتبہ چلائیں۔</p><button id="migrateBtn" class="primary" type="button">پرانے نمبروں کی جانچ اور محفوظ کریں</button><div id="migrationMsg"></div></div>
+<div id="pending"></div><div id="approvedAdmin"></div></section>
+</main><footer>خٹک بیلٹ ٹیلی فون ڈائریکٹری — عوامی سہولت کے لیے</footer>
 <script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import { getFirestore, collection, query, where, onSnapshot, doc, updateDoc, deleteDoc, serverTimestamp, getDoc, getDocs, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-const firebaseConfig = {
- apiKey: "AIzaSyCmnRPxRLUOKl1yiXLBBb4F6p6wfvt24bo",
- authDomain: "khattak-belt-phone-directory.firebaseapp.com",
- projectId: "khattak-belt-phone-directory",
- storageBucket: "khattak-belt-phone-directory.firebasestorage.app",
- messagingSenderId: "140849832714",
- appId: "1:140849832714:web:90b684691aab55c08dd0f3"
-};
-const ADMIN_UID = "SMmGCci6ZhTPJFmf6n5Bh6VtJAl1";
-const $ = id => document.getElementById(id);
-let db, auth, allContacts=[];
-let stopPending=null, stopApprovedAdmin=null, phoneTimer=null;
-function message(el,text){el.innerHTML='<div class="msg"></div>';el.firstChild.textContent=text;}
-function normalizePhone(value){
- let digits=String(value||"").replace(/\D/g,"");
- if(digits.startsWith("0092")) digits="0"+digits.slice(4);
- else if(digits.startsWith("92")) digits="0"+digits.slice(2);
- return digits;
-}
-function validPhone(phone){return /^03\d{9}$/.test(phone);}
-function phoneLockRef(phone){return doc(db,"phoneLocks",phone);}
-document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
- document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));
- ["directory","submit","admin"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));
-}));
-function renderContacts(){
- const term=$("search").value.trim().toLowerCase();
- const filtered=allContacts.filter(c=>[c.name,c.phone,c.village,c.profession,c.details].join(" ").toLowerCase().includes(term));
- $("contacts").innerHTML="";
- if(!filtered.length){$("contacts").innerHTML='<div class="empty">ابھی کوئی منظور شدہ رابطہ موجود نہیں۔</div>';return;}
- filtered.forEach(c=>{
-  const el=document.createElement("div");el.className="card";
-  const title=document.createElement("div");title.className="row";
-  const nm=document.createElement("div");nm.className="name";nm.textContent=c.name||"نام درج نہیں";
-  const tag=document.createElement("span");tag.className="pill";tag.textContent=c.village||"علاقہ درج نہیں";
-  title.append(nm,tag);el.append(title);
-  const ph=document.createElement("div");ph.className="phone";ph.textContent=c.phone||"";el.append(ph);
-  const meta=document.createElement("div");meta.className="meta";meta.textContent=[c.profession,c.details].filter(Boolean).join(" • ");el.append(meta);
-  const actions=document.createElement("div");actions.className="row";
-  const call=document.createElement("button");call.textContent="کال کریں";call.onclick=()=>location.href="tel:"+c.phone;
-  const wa=document.createElement("button");wa.textContent="WhatsApp";wa.onclick=()=>window.open("https://wa.me/"+(c.phone||"").replace(/\D/g,""),"_blank");
-  actions.append(call,wa);el.append(actions);$("contacts").append(el);
- });
-}
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getFirestore,collection,addDoc,query,where,onSnapshot,doc,updateDoc,deleteDoc,serverTimestamp,getDoc,getDocs,writeBatch,runTransaction} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import {getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const firebaseConfig={apiKey:"AIzaSyCmnRPxRLUOKl1yiXLBBb4F6p6wfvt24bo",authDomain:"khattak-belt-phone-directory.firebaseapp.com",projectId:"khattak-belt-phone-directory",storageBucket:"khattak-belt-phone-directory.firebasestorage.app",messagingSenderId:"140849832714",appId:"1:140849832714:web:90b684691aab55c08dd0f3"};
+const ADMIN_UID="SMmGCci6ZhTPJFmf6n5Bh6VtJAl1";
+const $=id=>document.getElementById(id);let db,auth,allContacts=[],stopPending=null,stopApprovedAdmin=null,phoneTimer=null,phoneAvailable=false;
+function message(el,text,error=false){el.innerHTML="";const d=document.createElement("div");d.className="msg"+(error?" error":"");d.textContent=text;el.append(d)}
+function normalizePhone(value){let n=String(value||"").replace(/\D/g,"");if(n.startsWith("0092"))n="0"+n.slice(4);else if(n.startsWith("92"))n="0"+n.slice(2);return n}
+function validPhone(n){return /^03\d{9}$/.test(n)}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["directory","submit","admin"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab))}));
+function renderContacts(){const term=$("search").value.trim().toLowerCase(),filtered=allContacts.filter(c=>[c.name,c.phone,c.village,c.profession,c.details].join(" ").toLowerCase().includes(term));$("contacts").innerHTML="";if(!filtered.length){$("contacts").innerHTML='<div class="empty">ابھی کوئی منظور شدہ رابطہ موجود نہیں۔</div>';return}
+filtered.forEach(c=>{const el=document.createElement("div");el.className="card";const title=document.createElement("div");title.className="row";const nm=document.createElement("div");nm.className="name";nm.textContent=c.name||"نام درج نہیں";const tag=document.createElement("span");tag.className="pill";tag.textContent=c.village||"علاقہ درج نہیں";title.append(nm,tag);el.append(title);const ph=document.createElement("div");ph.className="phone";ph.textContent=c.phone||"";el.append(ph);const meta=document.createElement("div");meta.className="meta";meta.textContent=[c.profession,c.details].filter(Boolean).join(" • ");el.append(meta);const actions=document.createElement("div");actions.className="row";const call=document.createElement("button");call.textContent="کال کریں";call.onclick=()=>location.href="tel:"+c.phone;const wa=document.createElement("button");wa.textContent="WhatsApp";wa.onclick=()=>window.open("https://wa.me/"+normalizePhone(c.phone).replace(/^0/,"92"),"_blank");actions.append(call,wa);el.append(actions);$("contacts").append(el)})}
 $("search").addEventListener("input",renderContacts);
-$("contactForm").elements.phone.addEventListener("input",()=>{
- clearTimeout(phoneTimer);
- $("phoneMsg").innerHTML="";
- const phone=normalizePhone($("contactForm").elements.phone.value);
- if(!phone)return;
- if(!validPhone(phone)){message($("phoneMsg"),"پاکستانی موبائل نمبر 03XXXXXXXXX کی صورت میں درج کریں۔");return;}
- phoneTimer=setTimeout(async()=>{
-  try{
-   const snap=await getDoc(phoneLockRef(phone));
-   if(snap.exists())message($("phoneMsg"),"یہ نمبر پہلے سے ڈائریکٹری میں محفوظ ہے۔ دوسرا نمبر درج کریں۔");
-  }catch(e){message($("phoneMsg"),"نمبر کی فوری جانچ نہیں ہوسکی؛ جمع کرواتے وقت دوبارہ جانچ ہوگی۔");}
- },350);
-});
-$("contactForm").addEventListener("submit",async e=>{
- e.preventDefault();
- const form=e.target, f=new FormData(form), v=Object.fromEntries(f.entries());
- const phone=normalizePhone(v.phone);
- if(!validPhone(phone)){message($("submitMsg"),"درست پاکستانی موبائل نمبر درج کریں، مثلاً 03001234567۔");return;}
- $("submitBtn").disabled=true;
- const contactRef=doc(collection(db,"contacts")), lockRef=phoneLockRef(phone);
- try{
-  await runTransaction(db,async transaction=>{
-   const lockSnap=await transaction.get(lockRef);
-   if(lockSnap.exists())throw new Error("DUPLICATE_PHONE");
-   transaction.set(contactRef,{
-    name:v.name.trim(),phone:phone,phoneKey:phone,village:v.village.trim(),
-    profession:(v.profession||"").trim(),details:(v.details||"").trim(),
-    status:"pending",createdAt:serverTimestamp()
-   });
-   transaction.set(lockRef,{contactId:contactRef.id,createdAt:serverTimestamp()});
-  });
-  form.reset();$("phoneMsg").innerHTML="";
-  message($("submitMsg"),"درخواست موصول ہوگئی۔ منظوری کے بعد نمبر ڈائریکٹری میں شامل ہوگا۔");
- }catch(err){
-  if(err.message==="DUPLICATE_PHONE")message($("submitMsg"),"یہ موبائل نمبر پہلے سے موجود ہے۔ ایک نمبر دوبارہ جمع نہیں ہوسکتا۔");
-  else message($("submitMsg"),"درخواست جمع نہیں ہوسکی۔ Firebase Rules اور انٹرنیٹ چیک کریں۔");
- }finally{$("submitBtn").disabled=false;}
-});
-function showPending(snapshot){
- $("pending").innerHTML="<h2>زیرِ منظوری درخواستیں</h2>";
- if(snapshot.empty){$("pending").innerHTML+='<div class="empty">کوئی زیرِ منظوری درخواست نہیں۔</div>';return;}
- snapshot.forEach(s=>{
-  const c=s.data(),el=document.createElement("div");el.className="card";
-  const info=document.createElement("div");info.textContent=`${c.name||""} — ${c.phone||""} — ${c.village||""} — ${c.profession||""}`;el.append(info);
-  const yes=document.createElement("button");yes.className="ok";yes.textContent="منظور کریں";
-  yes.onclick=async()=>{try{await updateDoc(doc(db,"contacts",s.id),{status:"approved"}); }catch(e){alert("منظوری نہیں ہوسکی۔ اجازت یا انٹرنیٹ چیک کریں۔");}};
-  const no=document.createElement("button");no.className="danger";no.textContent="مسترد کریں";
-  no.onclick=async()=>{try{
-   await runTransaction(db,async tx=>{
-    const lr=phoneLockRef(c.phoneKey||normalizePhone(c.phone)),ls=await tx.get(lr);
-    if(ls.exists()&&ls.data().contactId===s.id)tx.delete(lr);
-    tx.update(doc(db,"contacts",s.id),{status:"rejected"});
-   });
-  }catch(e){alert("درخواست مسترد نہیں ہوسکی۔");}};
-  el.append(yes,no);$("pending").append(el);
- });
-}
-function showApprovedAdmin(snapshot){
- const box=$("approvedAdmin");box.innerHTML="<h2>منظور شدہ رابطے</h2>";
- if(snapshot.empty){box.innerHTML+='<div class="empty">کوئی منظور شدہ رابطہ موجود نہیں۔</div>';return;}
- snapshot.forEach(s=>{
-  const c=s.data(),el=document.createElement("div");el.className="card";
-  const info=document.createElement("div");info.textContent=`${c.name||""} — ${c.phone||""} — ${c.village||""}`;el.append(info);
-  const del=document.createElement("button");del.className="danger";del.textContent="ڈیلیٹ کریں";
-  del.onclick=async()=>{
-   if(!confirm("کیا آپ واقعی یہ رابطہ مستقل طور پر حذف کرنا چاہتے ہیں؟"))return;
-   try{
-    await runTransaction(db,async tx=>{
-     const lr=phoneLockRef(c.phoneKey||normalizePhone(c.phone)),ls=await tx.get(lr);
-     if(ls.exists()&&ls.data().contactId===s.id)tx.delete(lr);
-     tx.delete(doc(db,"contacts",s.id));
-    });
-    alert("رابطہ حذف ہوگیا۔");
-   }catch(e){alert("حذف نہیں ہوسکا۔ یقینی بنائیں کہ آپ ایڈمن اکاؤنٹ سے لاگ اِن ہیں۔");}
-  };
-  el.append(del);box.append(el);
- });
-}
-async function migrateExistingContacts(){
- const [approved,pending]=await Promise.all([
-  getDocs(query(collection(db,"contacts"),where("status","==","approved"))),
-  getDocs(query(collection(db,"contacts"),where("status","==","pending")))
- ]);
- const docs=[...approved.docs,...pending.docs], groups=new Map(), invalid=[];
- docs.forEach(s=>{
-  const c=s.data(),p=normalizePhone(c.phone);
-  if(!validPhone(p)){invalid.push(c.name||s.id);return;}
-  if(!groups.has(p))groups.set(p,[]);
-  groups.get(p).push({id:s.id,data:c,phone:p});
- });
- const duplicates=[...groups.entries()].filter(([p,arr])=>arr.length>1);
- if(invalid.length){message($("migrationMsg"),"ان رابطوں کے نمبر درست پاکستانی موبائل فارمیٹ میں نہیں: "+invalid.join("، ")+"۔ پہلے انہیں درست کریں۔");return;}
- if(duplicates.length){
-  const details=duplicates.map(([p,arr])=>p+" ("+arr.map(x=>x.data.name||x.id).join("، ")+")").join("؛ ");
-  message($("migrationMsg"),"پرانے ریکارڈ میں ڈپلیکیٹ نمبر ملے ہیں۔ کوئی تبدیلی نہیں کی گئی: "+details);
-  return;
- }
- let count=0;
- for(const [phone,arr] of groups){
-  const item=arr[0],contactRef=doc(db,"contacts",item.id),lockRef=phoneLockRef(phone);
-  await runTransaction(db,async tx=>{
-   const lock=await tx.get(lockRef);
-   if(lock.exists()&&lock.data().contactId!==item.id)throw new Error("LOCK_CONFLICT");
-   tx.update(contactRef,{phone:phone,phoneKey:phone});
-   if(!lock.exists())tx.set(lockRef,{contactId:item.id,createdAt:serverTimestamp()});
-  });
-  count++;
- }
- message($("migrationMsg"),"مکمل ہوگیا۔ "+count+" موجودہ نمبرز کے لیے ڈپلیکیٹ روکنے کے ریکارڈ محفوظ ہوگئے۔");
-}
-$("migrateBtn").addEventListener("click",async()=>{
- $("migrateBtn").disabled=true;
- try{await migrateExistingContacts();}
- catch(e){message($("migrationMsg"),"جانچ مکمل نہیں ہوسکی۔ پہلے نئی Firebase Rules شائع ہونے کی تصدیق کریں۔");}
- finally{$("migrateBtn").disabled=false;}
-});
+async function checkPhone(){const n=normalizePhone($("phoneInput").value);phoneAvailable=false;$("submitBtn").disabled=true;if(!n){$("phoneMsg").innerHTML="";$("submitBtn").disabled=false;return}if(!validPhone(n)){message($("phoneMsg"),"درست پاکستانی موبائل نمبر درج کریں، مثال: 03001234567",true);return}
+try{const lock=await getDoc(doc(db,"phoneLocks",n));if(lock.exists()){message($("phoneMsg"),"یہ نمبر پہلے سے ڈائریکٹری میں موجود یا زیرِ منظوری ہے۔ دوسرا نمبر درج کریں۔",true)}else{phoneAvailable=true;message($("phoneMsg"),"یہ نمبر دستیاب ہے۔") ;$("submitBtn").disabled=false}}catch(e){message($("phoneMsg"),"نمبر کی جانچ نہیں ہوسکی۔ دوبارہ کوشش کریں۔",true)}}
+$("phoneInput").addEventListener("input",()=>{clearTimeout(phoneTimer);$("submitBtn").disabled=true;phoneTimer=setTimeout(checkPhone,450)});
+function showPending(snapshot){$("pending").innerHTML="<h2>زیرِ منظوری درخواستیں</h2>";if(snapshot.empty){$("pending").innerHTML+='<div class="empty">کوئی زیرِ منظوری درخواست نہیں۔</div>';return}
+snapshot.forEach(s=>{const c=s.data(),el=document.createElement("div");el.className="card";const info=document.createElement("div");info.textContent=`${c.name||""} — ${c.phone||""} — ${c.village||""} — ${c.profession||""}`;el.append(info);
+const editBox=document.createElement("div");editBox.className="hidden";const fields=[["name","نام",c.name||""],["phone","موبائل نمبر",c.phone||""],["village","گاؤں / علاقہ",c.village||""],["profession","پیشہ / کاروبار",c.profession||""],["details","اضافی تفصیل",c.details||""]];const inputs={};
+for(const [key,label,value] of fields){const lab=document.createElement("label");lab.textContent=label;const inp=document.createElement("input");inp.value=value;inp.maxLength=key==="details"?120:70;inp.style.width="100%";inp.style.margin="5px 0 10px";if(key==="phone")inp.inputMode="tel";inputs[key]=inp;editBox.append(lab,inp)}
+const save=document.createElement("button");save.className="primary";save.textContent="محفوظ کرکے منظور کریں";save.onclick=async()=>{const name=inputs.name.value.trim(),phone=normalizePhone(inputs.phone.value),village=inputs.village.value.trim();if(!name||!village||!validPhone(phone)){alert("نام، درست موبائل نمبر اور گاؤں لازمی درج کریں۔");return}save.disabled=true;try{await runTransaction(db,async tx=>{const contactRef=doc(db,"contacts",s.id),contactSnap=await tx.get(contactRef);if(!contactSnap.exists()||contactSnap.data().status!=="pending")throw new Error("درخواست اب زیرِ منظوری نہیں ہے۔");const oldKey=contactSnap.data().phoneKey||normalizePhone(contactSnap.data().phone),newLockRef=doc(db,"phoneLocks",phone),oldLockRef=doc(db,"phoneLocks",oldKey);const newLockSnap=await tx.get(newLockRef);let oldLockSnap=null;if(oldKey!==phone)oldLockSnap=await tx.get(oldLockRef);if(newLockSnap.exists()&&newLockSnap.data().contactId!==s.id)throw new Error("یہ نیا نمبر پہلے سے کسی دوسرے رابطے کے ساتھ محفوظ ہے۔");tx.update(contactRef,{name,phone,phoneKey:phone,village,profession:inputs.profession.value.trim(),details:inputs.details.value.trim(),status:"approved",editedAt:serverTimestamp()});if(oldKey!==phone&&oldLockSnap&&oldLockSnap.exists()&&oldLockSnap.data().contactId===s.id)tx.delete(oldLockRef);tx.set(newLockRef,{contactId:s.id})});alert("درست شدہ رابطہ محفوظ اور منظور ہوگیا۔")}catch(e){alert(e.message||"ترمیم اور منظوری مکمل نہیں ہوسکی۔")}finally{save.disabled=false}};
+const cancel=document.createElement("button");cancel.textContent="واپس";cancel.onclick=()=>editBox.classList.add("hidden");editBox.append(save,cancel);const edit=document.createElement("button");edit.textContent="ایڈٹ کرکے منظور کریں";edit.onclick=()=>editBox.classList.toggle("hidden");
+const yes=document.createElement("button");yes.className="ok";yes.textContent="بغیر ترمیم منظور کریں";yes.onclick=async()=>{try{await updateDoc(doc(db,"contacts",s.id),{status:"approved"})}catch(e){alert("منظوری نہیں ہوسکی۔ اجازت یا انٹرنیٹ چیک کریں۔")}};
+const no=document.createElement("button");no.className="danger";no.textContent="مسترد کریں";no.onclick=async()=>{if(!confirm("کیا درخواست مسترد کریں؟"))return;try{const batch=writeBatch(db);if(c.phoneKey){const lr=doc(db,"phoneLocks",c.phoneKey),ls=await getDoc(lr);if(ls.exists()&&ls.data().contactId===s.id)batch.delete(lr)}batch.update(doc(db,"contacts",s.id),{status:"rejected"});await batch.commit()}catch(e){alert("درخواست مسترد نہیں ہوسکی۔")}};
+el.append(edit,yes,no,editBox);$("pending").append(el)})}
+function showApprovedAdmin(snapshot){const box=$("approvedAdmin");box.innerHTML="<h2>منظور شدہ رابطے</h2>";if(snapshot.empty){box.innerHTML+='<div class="empty">کوئی منظور شدہ رابطہ موجود نہیں۔</div>';return}
+snapshot.forEach(s=>{const c=s.data(),el=document.createElement("div");el.className="card";const info=document.createElement("div");info.textContent=`${c.name||""} — ${c.phone||""} — ${c.village||""}`;el.append(info);const del=document.createElement("button");del.className="danger";del.textContent="ڈیلیٹ کریں";del.onclick=async()=>{if(!confirm("کیا آپ واقعی یہ رابطہ مستقل طور پر حذف کرنا چاہتے ہیں؟"))return;try{const batch=writeBatch(db);if(c.phoneKey){const lr=doc(db,"phoneLocks",c.phoneKey),ls=await getDoc(lr);if(ls.exists()&&ls.data().contactId===s.id)batch.delete(lr)}batch.delete(doc(db,"contacts",s.id));await batch.commit();alert("رابطہ حذف ہوگیا۔")}catch(e){alert("حذف نہیں ہوسکا۔ ایڈمن لاگ اِن چیک کریں۔")}};el.append(del);box.append(el)})}
 const app=initializeApp(firebaseConfig);db=getFirestore(app);auth=getAuth(app);
-onSnapshot(query(collection(db,"contacts"),where("status","==","approved")),snap=>{
- allContacts=snap.docs.map(d=>({id:d.id,...d.data()}));renderContacts();
-},err=>{$("contacts").innerHTML='<div class="empty">ڈائریکٹری لوڈ نہیں ہوسکی۔ انٹرنیٹ یا Firebase Rules چیک کریں۔</div>';});
-$("loginForm").addEventListener("submit",async e=>{
- e.preventDefault();const f=new FormData(e.target);
- try{await signInWithEmailAndPassword(auth,f.get("email"),f.get("password"));}
- catch(err){message($("adminMsg"),"لاگ اِن ناکام۔ ای میل اور پاس ورڈ چیک کریں۔");}
-});
-onAuthStateChanged(auth,user=>{
- if(stopPending){stopPending();stopPending=null;}
- if(stopApprovedAdmin){stopApprovedAdmin();stopApprovedAdmin=null;}
- const isAdmin=!!user&&user.uid===ADMIN_UID;
- $("logout").classList.toggle("hidden",!isAdmin);
- $("migration").classList.toggle("hidden",!isAdmin);
- if(user&&!isAdmin){signOut(auth);message($("adminMsg"),"یہ اکاؤنٹ ایڈمن کی اجازت نہیں رکھتا۔");}
- if(isAdmin){
-  $("loginForm").classList.add("hidden");message($("adminMsg"),"ایڈمن لاگ اِن کامیاب۔");
-  stopPending=onSnapshot(query(collection(db,"contacts"),where("status","==","pending")),showPending,()=>message($("adminMsg"),"درخواستیں لوڈ نہیں ہوسکیں۔"));
-  stopApprovedAdmin=onSnapshot(query(collection(db,"contacts"),where("status","==","approved")),showApprovedAdmin,()=>message($("adminMsg"),"منظور شدہ رابطے لوڈ نہیں ہوسکے۔"));
- }else{
-  $("loginForm").classList.remove("hidden");$("pending").innerHTML="";$("approvedAdmin").innerHTML="";
- }
-});
-$("logout").onclick=()=>signOut(auth);
-if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js"));
-</script>
-</body>
-</html>
+onSnapshot(query(collection(db,"contacts"),where("status","==","approved")),snap=>{allContacts=snap.docs.map(d=>({id:d.id,...d.data()}));renderContacts()},()=>{$("contacts").innerHTML='<div class="empty">ڈائریکٹری لوڈ نہیں ہوسکی۔ انٹرنیٹ یا Firebase Rules چیک کریں۔</div>'});
+$("contactForm").addEventListener("submit",async e=>{e.preventDefault();const f=new FormData(e.target),v=Object.fromEntries(f.entries()),n=normalizePhone(v.phone);if(!validPhone(n)){message($("submitMsg"),"درست پاکستانی موبائل نمبر درج کریں۔",true);return}if(!phoneAvailable){await checkPhone();if(!phoneAvailable){message($("submitMsg"),"یہ نمبر دستیاب نہیں یا اس کی جانچ مکمل نہیں ہوئی۔",true);return}}
+$("submitBtn").disabled=true;try{await runTransaction(db,async tx=>{const lockRef=doc(db,"phoneLocks",n),lockSnap=await tx.get(lockRef);if(lockSnap.exists())throw new Error("DUPLICATE");const contactRef=doc(collection(db,"contacts"));tx.set(contactRef,{name:v.name.trim(),phone:n,phoneKey:n,village:v.village.trim(),profession:(v.profession||"").trim(),details:(v.details||"").trim(),status:"pending",createdAt:serverTimestamp()});tx.set(lockRef,{contactId:contactRef.id})});e.target.reset();$("phoneMsg").innerHTML="";phoneAvailable=false;message($("submitMsg"),"درخواست موصول ہوگئی۔ منظوری کے بعد نمبر ڈائریکٹری میں شامل ہوگا。")}catch(err){message($("submitMsg"),err.message==="DUPLICATE"?"یہ نمبر پہلے سے درج ہے۔ ایک نمبر دوبارہ شامل نہیں ہوسکتا۔":"درخواست جمع نہیں ہوسکی۔ انٹرنیٹ یا Firebase Rules چیک کریں۔",true)}finally{$("submitBtn").disabled=false}});
+$("loginForm").addEventListener("submit",async e=>{e.preventDefault();const f=new FormData(e.target);try{await signInWithEmailAndPassword(auth,f.get("email"),f.get("password"))}catch(err){message($("adminMsg"),"لاگ اِن ناکام۔ ای میل اور پاس ورڈ چیک کریں۔",true)}});
+$("migrateBtn").addEventListener("click",async()=>{if(!confirm("موجودہ منظور شدہ اور زیرِ منظوری نمبروں کی جانچ شروع کریں؟"))return;$("migrateBtn").disabled=true;try{const snap=await getDocs(query(collection(db,"contacts"),where("status","in",["approved","pending"]))),rows=snap.docs.map(s=>({id:s.id,data:s.data(),key:normalizePhone(s.data().phone)})),seen=new Map(),bad=[];for(const r of rows){if(!validPhone(r.key)){bad.push(`${r.data.name||r.id}: غیر درست نمبر`);continue}if(seen.has(r.key))bad.push(`ایک ہی نمبر دو رابطوں میں ہے: ${r.key}`);else seen.set(r.key,r.id)}if(bad.length){message($("migrationMsg"),"کوئی تبدیلی نہیں کی گئی۔ پہلے یہ مسئلہ حل کریں: "+bad.join("؛ "),true);return}const batch=writeBatch(db);for(const r of rows){batch.update(doc(db,"contacts",r.id),{phoneKey:r.key});batch.set(doc(db,"phoneLocks",r.key),{contactId:r.id})}await batch.commit();message($("migrationMsg"),`${rows.length} موجودہ رابطوں کے نمبر کامیابی سے محفوظ ہوگئے۔ اب ڈپلیکیٹ نمبر قبول نہیں ہوگا۔`)}catch(e){message($("migrationMsg"),"جانچ مکمل نہیں ہوسکی۔ "+(e.message||"Firebase Rules یا انٹرنیٹ چیک کریں۔"),true)}finally{$("migrateBtn").disabled=false}});
+onAuthStateChanged(auth,user=>{if(stopPending){stopPending();stopPending=null}if(stopApprovedAdmin){stopApprovedAdmin();stopApprovedAdmin=null}const isAdmin=!!user&&user.uid===ADMIN_UID;$("logout").classList.toggle("hidden",!isAdmin);$("migrationBox").classList.toggle("hidden",!isAdmin);if(user&&!isAdmin){signOut(auth);message($("adminMsg"),"یہ اکاؤنٹ ایڈمن کی اجازت نہیں رکھتا۔",true)}if(isAdmin){$("loginForm").classList.add("hidden");message($("adminMsg"),"ایڈمن لاگ اِن کامیاب۔");stopPending=onSnapshot(query(collection(db,"contacts"),where("status","==","pending")),showPending,()=>message($("adminMsg"),"درخواستیں لوڈ نہیں ہوسکیں۔",true));stopApprovedAdmin=onSnapshot(query(collection(db,"contacts"),where("status","==","approved")),showApprovedAdmin,()=>message($("adminMsg"),"منظور شدہ رابطے لوڈ نہیں ہوسکے۔",true))}else{$("loginForm").classList.remove("hidden");$("pending").innerHTML="";$("approvedAdmin").innerHTML=""}});
+$("logout").onclick=()=>signOut(auth);if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js"));
+</script></body></html>
